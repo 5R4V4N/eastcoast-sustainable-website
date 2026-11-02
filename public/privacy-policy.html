@@ -106,17 +106,27 @@
                     <img src="logotext.png" alt="East Coast Sustainable Private Limited"
                         style="height:64px;width:auto;object-fit:contain;">
                 </a>
-                <ul class="hidden md:flex items-center space-x-7" style="font-size:14px;font-weight:500;">
+                <ul class="hidden lg:flex items-center space-x-6" style="font-size:14px;font-weight:500;">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#about">About</a></li>
                     <li><a href="index.html#services">Consulting</a></li>
-                    <li><a href="index.html#why-us">Why Us</a></li>
-                    <li><a href="index.html#clients">Clients</a></li>
+                    <li class="dropdown-parent relative py-3 -my-3">
+                        <a href="validation-and-verification.html" class="inline-flex items-center gap-1.5">Validation
+                            &amp; Verification <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+                        <ul class="services-dropdown absolute left-0 top-full w-64 py-2 z-50">
+                            <li><a href="validation-and-verification.html">Overview &amp; Process</a></li>
+                            <li><a href="standards-and-schemes.html">Standards &amp; Schemes</a></li>
+                            <li><a href="impartiality.html">Impartiality</a></li>
+                            <li><a href="confidentiality.html">Confidentiality</a></li>
+                            <li><a href="rules-on-marks.html">Use of Opinions &amp; Marks</a></li>
+                            <li><a href="apply.html">Apply</a></li>
+                        </ul>
+                    </li>
                     <li><a href="accreditations.html">Credentials</a></li>
                     <li><a href="resources.html">Resources</a></li>
                     <li><a href="index.html#contact">Contact</a></li>
                 </ul>
-                <div class="hidden md:flex items-center gap-3">
+                <div class="hidden lg:flex items-center gap-3">
                     <a href="index.html#contact"
                         style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
                         onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
@@ -151,7 +161,7 @@
                         </div>
                     </div>
                 </div>
-                <button id="hamburger" class="md:hidden text-2xl focus:outline-none" aria-label="Open menu"
+                <button id="hamburger" class="lg:hidden text-2xl focus:outline-none" aria-label="Open menu"
                     style="color:#1d235c;background:none;border:none;cursor:pointer;">
                     <i class="fa-solid fa-bars"></i>
                 </button>
@@ -168,8 +178,8 @@
                 <li><a href="index.html" class="mobile-link block">Home</a></li>
                 <li><a href="index.html#about" class="mobile-link block">About</a></li>
                 <li><a href="index.html#services" class="mobile-link block">Consulting</a></li>
-                <li><a href="index.html#why-us" class="mobile-link block">Why Us</a></li>
-                <li><a href="index.html#clients" class="mobile-link block">Clients</a></li>
+                <li><a href="validation-and-verification.html" class="mobile-link block">Validation &amp;
+                        Verification</a></li>
                 <li><a href="accreditations.html" class="mobile-link block">Credentials</a></li>
                 <li><a href="resources.html" class="mobile-link block">Resources</a></li>
                 <li><a href="index.html#contact" class="mobile-link block">Contact</a></li>
@@ -276,7 +286,7 @@
         <!-- BEGIN:footer -->
         <footer class="bg-white border-t border-[rgba(0,0,0,0.05)] pt-20 pb-8 px-6 relative z-10">
             <div class="container mx-auto max-w-7xl">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                     <div>
                         <div class="mb-6">
                             <a href="index.html"><img src="logotext.png" alt="East Coast Sustainable Private Limited"
@@ -313,6 +323,17 @@
                                     Footprint</a></li>
                             <li><a href="index.html#services" class="hover:text-gold transition-colors">Solar Energy</a>
                             </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Validation &amp; Verification</h4>
+                        <ul class="space-y-3 text-sm text-muted">
+                            <li><a href="validation-and-verification.html" class="hover:text-gold transition-colors">Overview &amp; Process</a></li>
+                            <li><a href="standards-and-schemes.html" class="hover:text-gold transition-colors">Standards &amp; Schemes</a></li>
+                            <li><a href="impartiality.html" class="hover:text-gold transition-colors">Impartiality</a></li>
+                            <li><a href="confidentiality.html" class="hover:text-gold transition-colors">Confidentiality</a></li>
+                            <li><a href="rules-on-marks.html" class="hover:text-gold transition-colors">Use of Opinions &amp; Marks</a></li>
+                            <li><a href="apply.html" class="hover:text-gold transition-colors">Apply</a></li>
                         </ul>
                     </div>
                 </div>
@@ -355,12 +376,20 @@
                             </a>
                         </p>
                     </div>
-                    <div class="pt-6 text-center text-xs text-muted space-y-2">
+                    <div class="pt-6 text-center text-xs text-muted space-y-3">
+                        <p class="max-w-3xl mx-auto">Independent validation and verification of environmental
+                            information · The company is not accredited by any accreditation body for validation or
+                            verification activities.</p>
+                        <nav aria-label="Policies"
+                            class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 [&>a:hover]:text-[#1d235c]">
+                            <a href="impartiality.html">Impartiality</a><span aria-hidden="true">·</span>
+                            <a href="confidentiality.html">Confidentiality</a><span aria-hidden="true">·</span>
+                            <a href="rules-on-marks.html">Use of Opinions &amp; Marks</a><span aria-hidden="true">·</span>
+                            <a href="accreditations.html">Credentials</a><span aria-hidden="true">·</span>
+                            <a href="privacy-policy.html">Privacy Policy</a><span aria-hidden="true">·</span>
+                            <a href="index.html#contact">Contact</a>
+                        </nav>
                         <p>&copy; 2026 East Coast Sustainable Private Limited. All Rights Reserved.</p>
-                        <div class="flex items-center justify-center gap-3">
-                            <a href="privacy-policy.html" class="hover:text-[#1d235c] transition-colors">Privacy
-                                Policy</a>
-                        </div>
                     </div>
                 </div>
             </div>
