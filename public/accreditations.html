@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accreditations — East Coast Sustainable Private Limited </title>
     <meta name="description" content="Accreditations and certifications of East Coast Sustainable Private Limited .">
+    <!-- BEGIN:head -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon.png">
-    <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -41,6 +41,7 @@
         }
     </script>
     <link rel="stylesheet" href="styles.css">
+    <!-- END:head -->
     <style>
         .accred-card {
             transition: transform .25s ease, box-shadow .25s ease;
@@ -61,27 +62,18 @@
     style="font-family:'Plus Jakarta Sans',sans-serif;background:#fff;">
 
     <div class="content-layer">
-        <div class="hidden md:block border-b" style="border-color:#e8eaed;background:#fff;">
-            <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-2"
-                style="font-size:13px;color:#5f6368;">
+        <!-- BEGIN:header -->
+        <div class="top-bar hidden md:block">
+            <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-2">
                 <div class="flex gap-6">
-                    <a href="tel:+919705300059" style="color:#5f6368;text-decoration:none;"
-                        onmouseover="this.style.color='#0066B3'" onmouseout="this.style.color='#5f6368'"><i
-                            class="fa-solid fa-phone mr-1" style="color:#0066B3;"></i> +91 9705300059</a>
-                    <a href="mailto:business@eastcoast.net.in" style="color:#5f6368;text-decoration:none;"
-                        onmouseover="this.style.color='#0066B3'" onmouseout="this.style.color='#5f6368'"><i
-                            class="fa-solid fa-envelope mr-1" style="color:#0066B3;"></i> business@eastcoast.net.in</a>
+                    <a href="tel:+919705300059"><i class="fa-solid fa-phone mr-1" style="color:#0066B3;"></i> +91 97053
+                        00059</a>
+                    <a href="mailto:business@eastcoast.net.in"><i class="fa-solid fa-envelope mr-1"
+                            style="color:#0066B3;"></i> business@eastcoast.net.in</a>
                 </div>
                 <div class="flex gap-4">
                     <a href="https://www.linkedin.com/in/east-coast-sustainable-private-ltd-632a38178/"
-                        style="color:#5f6368;text-decoration:none;" onmouseover="this.style.color='#0077B6'"
-                        onmouseout="this.style.color='#5f6368'"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://www.x.com/" style="color:#5f6368;text-decoration:none;"
-                        onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#5f6368'"><i
-                            class="fa-brands fa-twitter"></i></a>
-                    <a href="https://www.facebook.com/" style="color:#5f6368;text-decoration:none;"
-                        onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#5f6368'"><i
-                            class="fa-brands fa-facebook-f"></i></a>
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                 </div>
             </div>
         </div>
@@ -93,36 +85,19 @@
                     <img src="logotext.png" alt="East Coast Sustainable Private Limited"
                         style="height:64px;width:auto;object-fit:contain;">
                 </a>
-                <ul class="hidden md:flex items-center space-x-7" style="font-size:14px;font-weight:500;color:#202124;">
-                    <li><a href="index.html" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#202124'">Home</a>
-                    </li>
-                    <li><a href="index.html#about" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#202124'">About</a>
-                    </li>
-                    <li><a href="index.html#services" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'"
-                            onmouseout="this.style.color='#202124'">Services</a></li>
-                    <li><a href="index.html#why-us" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#202124'">Why Us</a>
-                    </li>
-                    <li><a href="index.html#clients" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#202124'">Clients</a>
-                    </li>
-                    <li><a href="accreditations.html" style="text-decoration:none;color:#0066B3;font-weight:700;"
-                            aria-current="page">Accreditations</a></li>
-                    <li><a href="resources.html" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'"
-                            onmouseout="this.style.color='#202124'">Resources</a></li>
-                    <li><a href="index.html#contact" style="text-decoration:none;color:#202124;"
-                            onmouseover="this.style.color='#0077B6'" onmouseout="this.style.color='#202124'">Contact</a>
-                    </li>
+                <ul class="hidden md:flex items-center space-x-7" style="font-size:14px;font-weight:500;">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Consulting</a></li>
+                    <li><a href="index.html#why-us">Why Us</a></li>
+                    <li><a href="index.html#clients">Clients</a></li>
+                    <li><a href="accreditations.html" aria-current="page">Credentials</a></li>
+                    <li><a href="resources.html">Resources</a></li>
                 </ul>
                 <div class="hidden md:flex items-center gap-3">
                     <a href="index.html#contact"
                         style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
-                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Get a
-                        Consultation</a>
+                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                        Us</a>
                     <button id="nav-login-btn" onclick="triggerGoogleLogin()"
                         class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
                         style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
@@ -153,7 +128,7 @@
                         </div>
                     </div>
                 </div>
-                <button id="hamburger" class="md:hidden text-2xl focus:outline-none"
+                <button id="hamburger" class="md:hidden text-2xl focus:outline-none" aria-label="Open menu"
                     style="color:#1d235c;background:none;border:none;cursor:pointer;">
                     <i class="fa-solid fa-bars"></i>
                 </button>
@@ -162,33 +137,22 @@
 
         <div id="mobile-menu" class="fixed inset-0 z-[60] opacity-0 invisible flex flex-col items-center justify-center"
             style="background:#fff;pointer-events:none;">
-            <button id="close-menu" class="absolute top-6 right-6 text-3xl focus:outline-none"
+            <button id="close-menu" class="absolute top-6 right-6 text-3xl focus:outline-none" aria-label="Close menu"
                 style="color:#1d235c;background:none;border:none;cursor:pointer;">
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <ul class="flex flex-col space-y-6 text-center" style="font-size:26px;font-weight:700;">
-                <li><a href="index.html" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Home</a></li>
-                <li><a href="index.html#about" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">About</a></li>
-                <li><a href="index.html#services" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Services</a>
-                </li>
-                <li><a href="index.html#why-us" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Why Us</a></li>
-                <li><a href="index.html#clients" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Clients</a>
-                </li>
-                <li><a href="accreditations.html" class="mobile-link block"
-                        style="color:#0066B3;text-decoration:none;font-weight:800;">Accreditations</a></li>
-                <li><a href="resources.html" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Resources</a>
-                </li>
-                <li><a href="index.html#contact" class="mobile-link block" style="color:#202124;text-decoration:none;"
-                        onmouseover="this.style.color='#F7941D'" onmouseout="this.style.color='#202124'">Contact</a>
-                </li>
+                <li><a href="index.html#about" class="mobile-link block">About</a></li>
+                <li><a href="index.html#services" class="mobile-link block">Consulting</a></li>
+                <li><a href="index.html#why-us" class="mobile-link block">Why Us</a></li>
+                <li><a href="index.html#clients" class="mobile-link block">Clients</a></li>
+                <li><a href="accreditations.html" aria-current="page" class="mobile-link block">Credentials</a></li>
+                <li><a href="resources.html" class="mobile-link block">Resources</a></li>
             </ul>
             <div class="mt-10 flex flex-col items-center gap-4">
+                <a href="index.html#contact" class="mobile-link"
+                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                    Us</a>
                 <button id="mobile-login-btn"
                     onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
                     class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
@@ -208,6 +172,7 @@
                 </div>
             </div>
         </div>
+        <!-- END:header -->
 
         <section class="page-hero pt-40 pb-20 px-6 text-white text-center" style="margin-top:37px;">
             <div class="container mx-auto max-w-4xl fade-in">
@@ -411,6 +376,7 @@
             </div>
         </section>
 
+        <!-- BEGIN:footer -->
         <footer class="bg-white border-t border-[rgba(0,0,0,0.05)] pt-20 pb-8 px-6 relative z-10">
             <div class="container mx-auto max-w-7xl">
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
@@ -420,25 +386,25 @@
                                     style="height:56px;width:auto;object-fit:contain;"></a>
                         </div>
                         <p class="text-muted text-sm leading-relaxed">Driving Efficiency, Enabling
-                            Sustainability.<br>Global-standard energy auditing &amp; consulting.</p>
+                            Sustainability.<br>Energy auditing and sustainability consulting.</p>
                     </div>
                     <div>
                         <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Quick Links</h4>
                         <ul class="space-y-3 text-sm text-muted">
                             <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
                             <li><a href="index.html#about" class="hover:text-gold transition-colors">About Us</a></li>
-                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Services</a>
-                            </li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Consulting
+                                    Services</a></li>
                             <li><a href="index.html#why-us" class="hover:text-gold transition-colors">Why Us</a></li>
                             <li><a href="index.html#clients" class="hover:text-gold transition-colors">Clients</a></li>
-                            <li><a href="accreditations.html"
-                                    class="hover:text-gold transition-colors">Accreditations</a></li>
+                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Credentials</a>
+                            </li>
                             <li><a href="resources.html" class="hover:text-gold transition-colors">Resources</a></li>
                             <li><a href="index.html#contact" class="hover:text-gold transition-colors">Contact</a></li>
                         </ul>
                     </div>
                     <div>
-                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Our Services</h4>
+                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Consulting Services</h4>
                         <ul class="space-y-3 text-sm text-muted">
                             <li><a href="index.html#services" class="hover:text-gold transition-colors">Energy
                                     Efficiency</a></li>
@@ -455,17 +421,21 @@
                 </div>
                 <div id="statutory-footer" class="pt-10 border-t border-[rgba(0,0,0,0.06)]">
                     <div class="rounded-[28px] bg-[#f6f8fb] px-6 py-10 md:px-12 text-center">
-                        <p class="text-[#1d235c] font-bold text-lg md:text-[22px] mb-6">&copy; 2026 East Coast Sustainable Private Limited</p>
+                        <p class="text-[#1d235c] font-bold text-lg md:text-[22px] mb-6">East Coast Sustainable Private
+                            Limited</p>
                         <div class="flex flex-wrap items-center justify-center gap-2.5 mb-6">
-                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
                                 <span class="uppercase tracking-wide text-muted font-semibold">CIN</span>
                                 <span class="text-[#1d235c] font-semibold">U74999AP2018PTC108807</span>
                             </span>
-                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
                                 <span class="uppercase tracking-wide text-muted font-semibold">GSTIN</span>
                                 <span class="text-[#1d235c] font-semibold">37AAFCE1160R1ZA</span>
                             </span>
-                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
                                 <span class="uppercase tracking-wide text-muted font-semibold">Incorporated on</span>
                                 <span class="text-[#1d235c] font-semibold">12 July 2018</span>
                             </span>
@@ -473,7 +443,8 @@
                         <p class="text-sm text-muted max-w-3xl mx-auto leading-relaxed">
                             <i class="fa-solid fa-location-dot text-jade mr-1.5"></i>
                             <span class="font-medium text-[#1d235c]">Registered Office:</span>
-                            6-80/1, Priya Gardens, Near Swamy Kalyana Mandapam, P.O. Simhachalam, Visakhapatnam – 530028, Andhra Pradesh, India
+                            6-80/1, Priya Gardens, Near Swamy Kalyana Mandapam, P.O. Simhachalam, Visakhapatnam – 530028,
+                            Andhra Pradesh, India
                         </p>
                         <p class="mt-4 text-sm text-muted flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                             <a href="tel:+919705300059" class="hover:text-[#1d235c] transition-colors">
@@ -482,136 +453,33 @@
                             <a href="mailto:business@eastcoast.net.in" class="hover:text-[#1d235c] transition-colors">
                                 <i class="fa-solid fa-envelope text-jade mr-1.5"></i>business@eastcoast.net.in
                             </a>
+                            <a href="https://www.eastcoast.net.in" class="hover:text-[#1d235c] transition-colors">
+                                <i class="fa-solid fa-globe text-jade mr-1.5"></i>www.eastcoast.net.in
+                            </a>
                         </p>
                     </div>
                     <div class="pt-6 text-center text-xs text-muted space-y-2">
-                        <p>All Rights Reserved.</p>
+                        <p>&copy; 2026 East Coast Sustainable Private Limited. All Rights Reserved.</p>
                         <div class="flex items-center justify-center gap-3">
-                            <a href="privacy-policy.html" class="hover:text-[#1d235c] transition-colors">Privacy Policy</a>
-                            <span class="text-[rgba(0,0,0,0.25)]">|</span>
-                            <a href="privacy-policy.html" class="hover:text-[#1d235c] transition-colors">Terms of Service</a>
+                            <a href="privacy-policy.html" class="hover:text-[#1d235c] transition-colors">Privacy
+                                Policy</a>
                         </div>
                     </div>
                 </div>
             </div>
         </footer>
+        <!-- END:footer -->
     </div>
 
+
+    <!-- BEGIN:scripts -->
     <div id="g-signin-hidden"
         style="position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;overflow:hidden;"></div>
-
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <!-- END:scripts -->
 
-    <script>
-            (function () {
-                const GOOGLE_CLIENT_ID = 'YOUR_GOOGLE_CLIENT_ID';
-                let isAuthenticated = false;
-                let currentUser = null;
-                let gisReady = false;
-
-                window.handleCredentialResponse = function (response) {
-                    fetch('/api/auth/google', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ credential: response.credential })
-                    })
-                        .then(res => {
-                            if (res.status === 403) { showAuthToast('Access Denied: You must use a company email address.', 'error'); throw new Error('Domain not allowed'); }
-                            if (!res.ok) throw new Error('Auth failed');
-                            return res.json();
-                        })
-                        .then(data => {
-                            if (data.success) { isAuthenticated = true; currentUser = data.user; updateAuthUI(); showAuthToast('Welcome, ' + data.user.name + '!', 'success'); }
-                        })
-                        .catch(err => { if (err.message !== 'Domain not allowed') showAuthToast('Sign-in failed. Please try again.', 'error'); });
-                };
-
-                window.triggerGoogleLogin = function () {
-                    if (!gisReady) { showAuthToast('Connecting to Google… please wait.', 'info'); setTimeout(window.triggerGoogleLogin, 800); return; }
-                    const btn = document.querySelector('#g-signin-hidden [role="button"]');
-                    if (btn) btn.click(); else google.accounts.id.prompt();
-                };
-
-                window.toggleUserDropdown = function () {
-                    const dd = document.getElementById('user-dropdown');
-                    dd.style.display = dd.style.display === 'none' ? 'block' : 'none';
-                };
-
-                document.addEventListener('click', function (e) {
-                    const menu = document.getElementById('nav-user-menu');
-                    const dd = document.getElementById('user-dropdown');
-                    if (menu && dd && !menu.contains(e.target)) dd.style.display = 'none';
-                });
-
-                window.handleLogout = function () {
-                    fetch('/api/auth/logout', { method: 'POST' }).then(() => {
-                        isAuthenticated = false; currentUser = null; updateAuthUI(); showAuthToast('Signed out successfully.', 'success');
-                        if (typeof google !== 'undefined' && google.accounts) google.accounts.id.disableAutoSelect();
-                    });
-                };
-
-                function updateAuthUI() {
-                    const loginBtn = document.getElementById('nav-login-btn');
-                    const userMenu = document.getElementById('nav-user-menu');
-                    const mobileLoginBtn = document.getElementById('mobile-login-btn');
-                    const mobileUserInfo = document.getElementById('mobile-user-info');
-
-                    const accredControls = document.getElementById('accred-auth-controls');
-
-                    if (isAuthenticated && currentUser) {
-                        if (loginBtn) loginBtn.style.display = 'none';
-                        if (userMenu) { userMenu.style.display = 'block'; document.getElementById('nav-user-avatar').src = currentUser.picture || ''; document.getElementById('nav-user-name').textContent = currentUser.name.split(' ')[0]; document.getElementById('dropdown-email').textContent = currentUser.email; }
-                        if (mobileLoginBtn) mobileLoginBtn.style.display = 'none';
-                        if (mobileUserInfo) { mobileUserInfo.style.display = 'flex'; document.getElementById('mobile-user-avatar').src = currentUser.picture || ''; document.getElementById('mobile-user-name').textContent = currentUser.name; }
-
-                        if (accredControls) accredControls.style.display = 'block';
-                        document.querySelectorAll('.auth-remove-btn').forEach(btn => btn.style.display = 'flex');
-                    } else {
-                        if (loginBtn) loginBtn.style.display = 'flex';
-                        if (userMenu) userMenu.style.display = 'none';
-                        if (mobileLoginBtn) mobileLoginBtn.style.display = 'flex';
-                        if (mobileUserInfo) mobileUserInfo.style.display = 'none';
-
-                        if (accredControls) accredControls.style.display = 'none';
-                        document.querySelectorAll('.auth-remove-btn').forEach(btn => btn.style.display = 'none');
-                    }
-                }
-
-                function showAuthToast(message, type) {
-                    const existing = document.getElementById('auth-toast');
-                    if (existing) existing.remove();
-                    const toast = document.createElement('div');
-                    toast.id = 'auth-toast';
-                    toast.style.cssText = 'position:fixed;bottom:24px;right:24px;z-index:9999;padding:14px 24px;border-radius:12px;font-family:"Plus Jakarta Sans",sans-serif;font-size:14px;font-weight:600;color:#fff;box-shadow:0 8px 32px rgba(0,0,0,.15);transform:translateY(20px);opacity:0;transition:all .3s cubic-bezier(.34,1.56,.64,1);max-width:380px;';
-                    toast.style.background = type === 'error' ? '#ea4335' : '#39B54A';
-                    toast.innerHTML = '<i class="fa-solid ' + (type === 'error' ? 'fa-circle-exclamation' : 'fa-circle-check') + ' mr-2"></i>' + message;
-                    document.body.appendChild(toast);
-                    requestAnimationFrame(() => { toast.style.transform = 'translateY(0)'; toast.style.opacity = '1'; });
-                    setTimeout(() => { toast.style.transform = 'translateY(20px)'; toast.style.opacity = '0'; setTimeout(() => toast.remove(), 300); }, 4000);
-                }
-
-                function initGIS() {
-                    if (typeof google === 'undefined' || !google.accounts) { setTimeout(initGIS, 200); return; }
-                    google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: handleCredentialResponse, auto_select: false, ux_mode: 'popup' });
-                    google.accounts.id.renderButton(document.getElementById('g-signin-hidden'), { type: 'standard', size: 'large', theme: 'outline' });
-                    gisReady = true;
-                }
-
-                function checkSession() {
-                    fetch('/api/auth/me').then(res => { if (res.ok) return res.json(); throw new Error('Not authenticated'); })
-                        .then(data => { if (data.authenticated) { isAuthenticated = true; currentUser = data.user; updateAuthUI(); } })
-                        .catch(() => { updateAuthUI(); });
-                }
-
-                window.reattachAuthRemovers = function () {
-                    if (isAuthenticated) {
-                        document.querySelectorAll('.auth-remove-btn').forEach(btn => btn.style.display = 'flex');
-                    }
-                };
-
-                window.addEventListener('DOMContentLoaded', () => { initGIS(); checkSession(); });
-            })();
-    </script>
 
     <script>
         function hexToRgba(hex, alpha) {

@@ -1,0 +1,109 @@
+        <div class="top-bar hidden md:block">
+            <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-2">
+                <div class="flex gap-6">
+                    <a href="tel:+919705300059"><i class="fa-solid fa-phone mr-1" style="color:#0066B3;"></i> +91 97053
+                        00059</a>
+                    <a href="mailto:business@eastcoast.net.in"><i class="fa-solid fa-envelope mr-1"
+                            style="color:#0066B3;"></i> business@eastcoast.net.in</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://www.linkedin.com/in/east-coast-sustainable-private-ltd-632a38178/"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav id="navbar" class="fixed w-full top-0 md:top-[37px] left-0 z-50" style="background:#fff;">
+            <div class="container mx-auto px-6 max-w-7xl py-3 flex justify-between items-center"
+                style="border-bottom:1px solid #e8eaed;">
+                <a href="index.html" class="flex items-center">
+                    <img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                        style="height:64px;width:auto;object-fit:contain;">
+                </a>
+                <ul class="hidden md:flex items-center space-x-7" style="font-size:14px;font-weight:500;">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Consulting</a></li>
+                    <li><a href="index.html#why-us">Why Us</a></li>
+                    <li><a href="index.html#clients">Clients</a></li>
+                    <li><a href="accreditations.html">Credentials</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="index.html#contact"
+                        style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
+                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                        Us</a>
+                    <button id="nav-login-btn" onclick="triggerGoogleLogin()"
+                        class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
+                        style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
+                        onmouseover="this.style.borderColor='#0066B3';this.style.color='#0066B3'"
+                        onmouseout="this.style.borderColor='#e8eaed';this.style.color='#1d235c'">
+                        <i class="fa-brands fa-google text-[14px]"></i> Sign In
+                    </button>
+                    <div id="nav-user-menu" class="relative" style="display:none;">
+                        <button id="nav-user-btn" onclick="toggleUserDropdown()"
+                            class="flex items-center gap-2 px-2 py-1 rounded-full transition-all"
+                            style="background:#f8f9fa;border:1.5px solid #e8eaed;cursor:pointer;">
+                            <img id="nav-user-avatar" src="" alt="" class="w-7 h-7 rounded-full object-cover">
+                            <span id="nav-user-name"
+                                class="text-sm font-medium text-[#1d235c] max-w-[100px] truncate"></span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-muted mr-1"></i>
+                        </button>
+                        <div id="user-dropdown"
+                            class="absolute right-0 top-full mt-2 w-56 bg-white rounded-xl shadow-2xl border border-[#e8eaed] py-2 z-50"
+                            style="display:none;">
+                            <div class="px-4 py-2 border-b border-[#e8eaed]">
+                                <p id="dropdown-email" class="text-xs text-muted truncate"></p>
+                            </div>
+                            <button onclick="handleLogout()"
+                                class="w-full text-left px-4 py-2.5 text-sm text-[#ea4335] hover:bg-[#fce8e6] transition-colors flex items-center gap-2"
+                                style="border:none;background:none;cursor:pointer;">
+                                <i class="fa-solid fa-right-from-bracket"></i> Sign Out
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button id="hamburger" class="md:hidden text-2xl focus:outline-none" aria-label="Open menu"
+                    style="color:#1d235c;background:none;border:none;cursor:pointer;">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="fixed inset-0 z-[60] opacity-0 invisible flex flex-col items-center justify-center"
+            style="background:#fff;pointer-events:none;">
+            <button id="close-menu" class="absolute top-6 right-6 text-3xl focus:outline-none" aria-label="Close menu"
+                style="color:#1d235c;background:none;border:none;cursor:pointer;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <ul class="flex flex-col space-y-6 text-center" style="font-size:26px;font-weight:700;">
+                <li><a href="index.html#about" class="mobile-link block">About</a></li>
+                <li><a href="index.html#services" class="mobile-link block">Consulting</a></li>
+                <li><a href="index.html#why-us" class="mobile-link block">Why Us</a></li>
+                <li><a href="index.html#clients" class="mobile-link block">Clients</a></li>
+                <li><a href="accreditations.html" class="mobile-link block">Credentials</a></li>
+                <li><a href="resources.html" class="mobile-link block">Resources</a></li>
+            </ul>
+            <div class="mt-10 flex flex-col items-center gap-4">
+                <a href="index.html#contact" class="mobile-link"
+                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                    Us</a>
+                <button id="mobile-login-btn"
+                    onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
+                    class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
+                    style="background:#fff;border:2px solid #e8eaed;color:#1d235c;cursor:pointer;">
+                    <i class="fa-brands fa-google"></i> Sign In with Google
+                </button>
+                <div id="mobile-user-info" style="display:none;" class="flex flex-col items-center gap-3">
+                    <img id="mobile-user-avatar" src="" alt=""
+                        class="w-14 h-14 rounded-full object-cover border-2 border-[#e8eaed]">
+                    <span id="mobile-user-name" class="text-lg font-semibold text-[#1d235c]"></span>
+                    <button
+                        onclick="handleLogout(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
+                        class="flex items-center gap-2 px-6 py-2 rounded-lg text-sm font-semibold transition-all"
+                        style="background:none;border:1.5px solid #ea4335;color:#ea4335;cursor:pointer;">
+                        <i class="fa-solid fa-right-from-bracket"></i> Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>

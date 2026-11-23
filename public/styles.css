@@ -53,6 +53,10 @@ body {
     text-decoration: none;
 }
 #navbar a:hover { color: var(--blue); }
+#navbar a[aria-current="page"] { color: #0066B3; font-weight: 700; }
+.mobile-link { color: var(--text); text-decoration: none; transition: color .2s; }
+.mobile-link:hover { color: var(--orange); }
+.mobile-link[aria-current="page"] { color: #0066B3; font-weight: 800; }
 .services-dropdown {
     opacity: 0;
     visibility: hidden;
