@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Independent Validation and Verification — East Coast Sustainable Private Limited</title>
+    <meta name="description"
+        content="Independent validation and verification of environmental information by East Coast Sustainable Private Limited.">
+    <!-- BEGIN:head -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mid: '#f8f9fa',
+                        orange: '#F7941D',
+                        yellow: '#FDB813',
+                        cyan: '#29ABE2',
+                        ocean: '#0066B3',
+                        navy: '#1B3A7A',
+                        green: '#39B54A',
+                        jade: '#39B54A',
+                        gold: '#FDB813',
+                        muted: '#5f6368',
+                        border: '#e8eaed',
+                        deep: '#1B3A7A',
+                    },
+                    fontFamily: {
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <!-- END:head -->
+</head>
+
+<body class="font-body text-[#5f6368] antialiased overflow-x-hidden"
+    style="font-family:'Plus Jakarta Sans',sans-serif;background:#fff;">
+
+    <div class="content-layer">
+        <!-- BEGIN:header -->
+        <div class="top-bar hidden md:block">
+            <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-2">
+                <div class="flex gap-6">
+                    <a href="tel:+919705300059"><i class="fa-solid fa-phone mr-1" style="color:#0066B3;"></i> +91 97053
+                        00059</a>
+                    <a href="mailto:business@eastcoast.net.in"><i class="fa-solid fa-envelope mr-1"
+                            style="color:#0066B3;"></i> business@eastcoast.net.in</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://www.linkedin.com/in/east-coast-sustainable-private-ltd-632a38178/"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav id="navbar" class="fixed w-full top-0 md:top-[37px] left-0 z-50" style="background:#fff;">
+            <div class="container mx-auto px-6 max-w-7xl py-3 flex justify-between items-center"
+                style="border-bottom:1px solid #e8eaed;">
+                <a href="index.html" class="flex items-center">
+                    <img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                        style="height:64px;width:auto;object-fit:contain;">
+                </a>
+                <ul class="hidden lg:flex items-center space-x-6" style="font-size:14px;font-weight:500;">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Consulting Services</a></li>
+                    <li class="dropdown-parent relative py-3 -my-3">
+                        <a href="validation-and-verification.html" aria-current="page" class="inline-flex items-center gap-1.5">Validation
+                            &amp; Verification <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+                        <ul class="services-dropdown absolute left-0 top-full w-72 py-2 z-50">
+                            <li><a href="validation-and-verification.html" aria-current="page">Validation and verification</a></li>
+                            <li><a href="process.html">Our process</a></li>
+                            <li><a href="standards-and-schemes.html">Standards and schemes</a></li>
+                            <li><a href="apply.html">Application and client information</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="accreditations.html">Credentials</a></li>
+                    <li><a href="competence.html">Competence</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <div class="hidden lg:flex items-center gap-3">
+                    <a href="index.html#contact"
+                        style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
+                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                        Us</a>
+                    <button id="nav-login-btn" onclick="triggerGoogleLogin()"
+                        class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
+                        style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
+                        onmouseover="this.style.borderColor='#0066B3';this.style.color='#0066B3'"
+                        onmouseout="this.style.borderColor='#e8eaed';this.style.color='#1d235c'">
+                        <i class="fa-brands fa-google text-[14px]"></i> Sign In
+                    </button>
+                    <div id="nav-user-menu" class="relative" style="display:none;">
+                        <button id="nav-user-btn" onclick="toggleUserDropdown()"
+                            class="flex items-center gap-2 px-2 py-1 rounded-full transition-all"
+                            style="background:#f8f9fa;border:1.5px solid #e8eaed;cursor:pointer;">
+                            <img id="nav-user-avatar" src="" alt="" class="w-7 h-7 rounded-full object-cover">
+                            <span id="nav-user-name"
+                                class="text-sm font-medium text-[#1d235c] max-w-[100px] truncate"></span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-muted mr-1"></i>
+                        </button>
+                        <div id="user-dropdown"
+                            class="absolute right-0 top-full mt-2 w-56 bg-white rounded-xl shadow-2xl border border-[#e8eaed] py-2 z-50"
+                            style="display:none;">
+                            <div class="px-4 py-2 border-b border-[#e8eaed]">
+                                <p id="dropdown-email" class="text-xs text-muted truncate"></p>
+                            </div>
+                            <button onclick="handleLogout()"
+                                class="w-full text-left px-4 py-2.5 text-sm text-[#ea4335] hover:bg-[#fce8e6] transition-colors flex items-center gap-2"
+                                style="border:none;background:none;cursor:pointer;">
+                                <i class="fa-solid fa-right-from-bracket"></i> Sign Out
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button id="hamburger" class="lg:hidden text-2xl focus:outline-none" aria-label="Open menu"
+                    style="color:#1d235c;background:none;border:none;cursor:pointer;">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="fixed inset-0 z-[60] opacity-0 invisible flex flex-col items-center justify-center"
+            style="background:#fff;pointer-events:none;">
+            <button id="close-menu" class="absolute top-6 right-6 text-3xl focus:outline-none" aria-label="Close menu"
+                style="color:#1d235c;background:none;border:none;cursor:pointer;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <ul class="flex flex-col space-y-6 text-center" style="font-size:26px;font-weight:700;">
+                <li><a href="index.html#about" class="mobile-link block">About</a></li>
+                <li><a href="index.html#services" class="mobile-link block">Consulting Services</a></li>
+                <li><a href="validation-and-verification.html" aria-current="page" class="mobile-link block">Validation &amp;
+                        Verification</a></li>
+                <li><a href="accreditations.html" class="mobile-link block">Credentials</a></li>
+                <li><a href="competence.html" class="mobile-link block">Competence</a></li>
+                <li><a href="resources.html" class="mobile-link block">Resources</a></li>
+            </ul>
+            <div class="mt-10 flex flex-col items-center gap-4">
+                <a href="index.html#contact" class="mobile-link"
+                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                    Us</a>
+                <button id="mobile-login-btn"
+                    onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
+                    class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
+                    style="background:#fff;border:2px solid #e8eaed;color:#1d235c;cursor:pointer;">
+                    <i class="fa-brands fa-google"></i> Sign In with Google
+                </button>
+                <div id="mobile-user-info" style="display:none;" class="flex flex-col items-center gap-3">
+                    <img id="mobile-user-avatar" src="" alt=""
+                        class="w-14 h-14 rounded-full object-cover border-2 border-[#e8eaed]">
+                    <span id="mobile-user-name" class="text-lg font-semibold text-[#1d235c]"></span>
+                    <button
+                        onclick="handleLogout(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
+                        class="flex items-center gap-2 px-6 py-2 rounded-lg text-sm font-semibold transition-all"
+                        style="background:none;border:1.5px solid #ea4335;color:#ea4335;cursor:pointer;">
+                        <i class="fa-solid fa-right-from-bracket"></i> Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- END:header -->
+
+        <!-- Content: ECSPL-WEB-CP-01 Issue 02, §5 -->
+        <section class="page-hero pt-40 pb-16 px-6 text-white text-center" style="margin-top:37px;">
+            <div class="container mx-auto max-w-4xl">
+                <span class="text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block opacity-70">VALIDATION
+                    &amp; VERIFICATION</span>
+                <h1 class="font-heading text-4xl md:text-5xl font-bold">Independent Validation and Verification</h1>
+            </div>
+        </section>
+
+        <main class="py-16 md:py-20 bg-mid px-4 sm:px-6">
+            <div class="container mx-auto max-w-4xl">
+                <article class="doc bg-white rounded-2xl border border-[#e8eaed] p-6 md:p-12">
+                    <p>East Coast Sustainable Private Limited performs validation and verification of environmental
+                        information as a conformity assessment activity, in accordance with ISO/IEC 17029:2019 and ISO
+                        14065:2020, using ISO 14064-3:2019 for greenhouse gas validation and verification and ISO
+                        14066:2023 for team competence. Engagements are conducted by competent teams, subject to
+                        independent technical review, and concluded by a decision taken by a person who did not perform
+                        the work.</p>
+
+                    <h2>What is validation?</h2>
+                    <p>Validation is the evaluation of the plausibility of a claim about information relating to
+                        activities or outcomes that are intended or planned — for example, the projected emission
+                        reductions of a proposed project, the assumptions in a baseline, or the design of a monitoring
+                        plan. Validation asks whether what is proposed is reasonable, and whether it meets the
+                        requirements of the applicable standard or programme.</p>
+
+                    <h2>What is verification?</h2>
+                    <p>Verification is the evaluation of a statement about information relating to activities or
+                        outcomes that have already occurred — for example, a greenhouse gas inventory for a reporting
+                        period, or the emission reductions actually achieved by a project. Verification asks whether
+                        the statement is materially correct and prepared in accordance with the applicable
+                        requirements, on the basis of evidence obtained.</p>
+
+                    <h2>Services offered</h2>
+                    <p>Subject to the scope for which the company is accredited or has applied, East Coast Sustainable
+                        offers: verification of organisational greenhouse gas inventories; validation of greenhouse gas
+                        projects; verification of greenhouse gas project emission reductions and removals; and
+                        validation and verification of environmental information under applicable programmes. Every
+                        engagement is accepted only where the company has the required competence, the required scope,
+                        and no conflict of interest that cannot be controlled.</p>
+
+                    <h2>What we will not do</h2>
+                    <p>We do not prepare the information we validate or verify. We do not advise a client on how to
+                        achieve a particular validation or verification conclusion. We do not accept an engagement where
+                        our impartiality cannot be safeguarded, and we discontinue an engagement if that position
+                        changes.</p>
+
+                    <nav class="doc-links" aria-label="Related pages">
+                        <a href="process.html">Our validation and verification process</a>
+                        <a href="standards-and-schemes.html">Standards and schemes</a>
+                        <a href="apply.html">Application and information required from clients</a>
+                    </nav>
+                </article>
+            </div>
+        </main>
+
+        <!-- BEGIN:footer -->
+        <footer class="bg-white border-t border-[rgba(0,0,0,0.05)] pt-20 pb-8 px-6 relative z-10">
+            <div class="container mx-auto max-w-7xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                    <div>
+                        <div class="mb-6">
+                            <a href="index.html"><img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                                    style="height:56px;width:auto;object-fit:contain;"></a>
+                        </div>
+                        <p class="text-muted text-sm leading-relaxed">Driving Efficiency, Enabling
+                            Sustainability.<br>Energy auditing and sustainability consulting.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Quick Links</h4>
+                        <ul class="space-y-3 text-sm text-muted">
+                            <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+                            <li><a href="index.html#about" class="hover:text-gold transition-colors">About Us</a></li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Consulting
+                                    Services</a></li>
+                            <li><a href="index.html#why-us" class="hover:text-gold transition-colors">Why Us</a></li>
+                            <li><a href="index.html#clients" class="hover:text-gold transition-colors">Clients</a></li>
+                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Credentials</a>
+                            </li>
+                            <li><a href="resources.html" class="hover:text-gold transition-colors">Resources</a></li>
+                            <li><a href="index.html#contact" class="hover:text-gold transition-colors">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Consulting Services</h4>
+                        <ul class="space-y-3 text-sm text-muted">
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Energy
+                                    Efficiency</a></li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Water Audits</a>
+                            </li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">PAT Audits</a>
+                            </li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Carbon
+                                    Footprint</a></li>
+                            <li><a href="index.html#services" class="hover:text-gold transition-colors">Solar Energy</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-[#1d235c] font-bold mb-6 text-lg">Validation &amp; Verification</h4>
+                        <ul class="space-y-3 text-sm text-muted">
+                            <li><a href="validation-and-verification.html" class="hover:text-gold transition-colors">Validation and verification</a></li>
+                            <li><a href="process.html" class="hover:text-gold transition-colors">Our process</a></li>
+                            <li><a href="standards-and-schemes.html" class="hover:text-gold transition-colors">Standards and schemes</a></li>
+                            <li><a href="competence.html" class="hover:text-gold transition-colors">Competence</a></li>
+                            <li><a href="apply.html" class="hover:text-gold transition-colors">Application and client information</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="statutory-footer" class="pt-10 border-t border-[rgba(0,0,0,0.06)]">
+                    <div class="rounded-[28px] bg-[#f6f8fb] px-6 py-10 md:px-12 text-center">
+                        <p class="text-[#1d235c] font-bold text-lg md:text-[22px] mb-6">East Coast Sustainable Private
+                            Limited</p>
+                        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-6">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                                <span class="uppercase tracking-wide text-muted font-semibold">CIN</span>
+                                <span class="text-[#1d235c] font-semibold">U74999AP2018PTC108807</span>
+                            </span>
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                                <span class="uppercase tracking-wide text-muted font-semibold">GSTIN</span>
+                                <span class="text-[#1d235c] font-semibold">37AAFCE1160R1ZA</span>
+                            </span>
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-jade/35 text-[11px]">
+                                <span class="uppercase tracking-wide text-muted font-semibold">Incorporated on</span>
+                                <span class="text-[#1d235c] font-semibold">12 July 2018</span>
+                            </span>
+                        </div>
+                        <p class="text-sm text-muted max-w-3xl mx-auto leading-relaxed">
+                            <i class="fa-solid fa-location-dot text-jade mr-1.5"></i>
+                            <span class="font-medium text-[#1d235c]">Registered Office:</span>
+                            6-80/1, Priya Gardens, Near Swamy Kalyana Mandapam, P.O. Simhachalam, Visakhapatnam – 530028,
+                            Andhra Pradesh, India
+                        </p>
+                        <p class="mt-4 text-sm text-muted flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                            <a href="tel:+919705300059" class="hover:text-[#1d235c] transition-colors">
+                                <i class="fa-solid fa-phone text-jade mr-1.5"></i>+91 97053 00059
+                            </a>
+                            <a href="mailto:business@eastcoast.net.in" class="hover:text-[#1d235c] transition-colors">
+                                <i class="fa-solid fa-envelope text-jade mr-1.5"></i>business@eastcoast.net.in
+                            </a>
+                            <a href="https://www.eastcoast.net.in" class="hover:text-[#1d235c] transition-colors">
+                                <i class="fa-solid fa-globe text-jade mr-1.5"></i>www.eastcoast.net.in
+                            </a>
+                        </p>
+                    </div>
+                    <div class="pt-6 text-center text-xs text-muted space-y-3">
+                        <p class="max-w-3xl mx-auto">Independent validation and verification of environmental
+                            information · East Coast Sustainable Private Limited is not accredited by any accreditation
+                            body for validation or verification activities, and no statement on this website should be
+                            read as a claim of accreditation.</p>
+                        <nav aria-label="Policies"
+                            class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 [&>a:hover]:text-[#1d235c]">
+                            <a href="impartiality.html">Impartiality</a><span aria-hidden="true">·</span>
+                            <a href="confidentiality.html">Confidentiality</a><span aria-hidden="true">·</span>
+                            <a href="accreditations.html">Accreditation status</a><span aria-hidden="true">·</span>
+                            <a href="rules-on-marks.html">Use of our opinions, references to our work, and marks</a><span
+                                aria-hidden="true">·</span>
+                            <a href="privacy-policy.html">Privacy</a><span aria-hidden="true">·</span>
+                            <a href="index.html#contact">Contact</a>
+                        </nav>
+                        <p>&copy; 2026 East Coast Sustainable Private Limited. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- END:footer -->
+    </div>
+
+    <!-- BEGIN:scripts -->
+    <div id="g-signin-hidden"
+        style="position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;overflow:hidden;"></div>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <!-- END:scripts -->
+</body>
+
+</html>
