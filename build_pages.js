@@ -2,6 +2,8 @@
 // Each page marks where a partial goes with <!-- BEGIN:name --> ... <!-- END:name -->;
 // everything between the markers is replaced on each run. Run after editing anything in partials/.
 //
+// 'pager' has no file: it is generated from the header's Validation & Verification dropdown.
+//
 //   npm run build:pages          rewrite pages in place
 //   npm run build:pages -- --check   exit 1 if any page is out of date (no writes)
 
@@ -19,8 +21,31 @@ const partials = Object.fromEntries(
         .map(f => [path.basename(f, '.html'), fs.readFileSync(path.join(PARTIALS_DIR, f), 'utf8')])
 );
 
+// The pager links the Validation & Verification pages in the order of the header dropdown.
+const dropdown = partials.header.match(/<ul class="services-dropdown[\s\S]*?<\/ul>/)[0];
+const series = [...dropdown.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(([, href, title]) => ({ href, title }));
+
+function pager(page) {
+    const at = series.findIndex(p => p.href === page);
+    if (at < 0) throw new Error(`${page}: has a pager but is not in the header dropdown`);
+    const step = (p, rel, label, icon) => p
+        ? `<a class="pager-step is-${rel}" rel="${rel}" href="${p.href}"><i class="fa-solid ${icon}" aria-hidden="true"></i>`
+            + `<span><span class="pager-label">${label}</span><span class="pager-title">${p.title}</span></span></a>`
+        : `<span class="pager-gap"></span>`;
+    const pages = series.map((p, i) =>
+        `                        <li><a href="${p.href}"${i === at ? ' aria-current="page"' : ''} aria-label="Page ${i + 1}: ${p.title}" title="${p.title}">${i + 1}</a></li>`);
+    return `                <nav class="pager" aria-label="Validation and verification pages">
+                    ${step(series[at - 1], 'prev', 'Previous', 'fa-arrow-left')}
+                    <ol class="pager-pages">
+${pages.join('\n')}
+                    </ol>
+                    ${step(series[at + 1], 'next', 'Next', 'fa-arrow-right')}
+                </nav>`;
+}
+
 // Per-page adjustments to a partial before it is inserted.
 function render(name, page) {
+    if (name === 'pager') return pager(page);
     let html = partials[name];
     if (name === 'header') {
         // Highlight the nav entry for the current page.
@@ -37,7 +62,7 @@ function render(name, page) {
 function stamp(source, page) {
     const pattern = /(<!-- BEGIN:([a-z-]+) -->)[\s\S]*?(\s*<!-- END:\2 -->)/g;
     return source.replace(pattern, (match, begin, name, end) => {
-        if (!(name in partials)) throw new Error(`${page}: no partial named "${name}"`);
+        if (name !== 'pager' && !(name in partials)) throw new Error(`${page}: no partial named "${name}"`);
         return `${begin}\n${render(name, page).replace(/\s+$/, '')}${end}`;
     });
 }
