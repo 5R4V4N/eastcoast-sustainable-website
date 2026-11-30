@@ -478,3 +478,14 @@ body {
 .doc .callout-key { border-left-color: #39B54A; background: #f2faf3; }
 .doc .doc-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 14px; }
 
+
+/* Policies page: three-column list of PDF links */
+.policy-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 640px) { .policy-list { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .policy-list { grid-template-columns: repeat(3, 1fr); } }
+.policy-item { display: flex; align-items: center; gap: 1.1rem; height: 100%; padding: 1.4rem 1.5rem; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); color: var(--navy); text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+.policy-item:hover, .policy-item:focus-visible { border-color: #0066B3; box-shadow: var(--shadow-md); }
+.policy-item i { flex: none; width: 2.25rem; text-align: center; font-size: 2.25rem; color: #0066B3; }
+.policy-name { display: block; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.policy-item:hover .policy-name { color: #0066B3; }
+.policy-date { display: block; margin-top: .35rem; font-size: 13px; color: var(--muted); }
