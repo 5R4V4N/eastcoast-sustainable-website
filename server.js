@@ -3,6 +3,7 @@ const cookieParser = require('cookie-parser');
 const { OAuth2Client } = require('google-auth-library');
 const crypto = require('crypto');
 const path = require('path');
+const fs = require('fs');
 
 const app = express();
 const PORT = 3000;
@@ -41,7 +42,21 @@ app.use((req, res, next) => {
     next();
 });
 
-app.use(express.static(path.join(__dirname, 'public'), {
+// Clean URLs, matching vercel.json: /process serves process.html, and the old forms
+// (/process.html, /process/, /index.html) redirect permanently to the clean one.
+const PUBLIC_DIR = path.join(__dirname, 'public');
+app.use((req, res, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    const query = req.url.slice(req.path.length);
+    if (/^\/index(\.html)?$/.test(req.path)) return res.redirect(308, '/' + query);
+    const old = /^\/([\w-]+)(?:\.html|\/)$/.exec(req.path);
+    if (old) return res.redirect(308, '/' + old[1] + query);
+    const clean = /^\/([\w-]+)$/.exec(req.path);
+    if (clean && fs.existsSync(path.join(PUBLIC_DIR, clean[1] + '.html'))) req.url = `/${clean[1]}.html${query}`;
+    next();
+});
+
+app.use(express.static(PUBLIC_DIR, {
     index: 'index.html',
     etag: false,
     lastModified: false
