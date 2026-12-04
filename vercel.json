@@ -6,6 +6,10 @@
   ],
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/index.js" },
+    { "src": "/index(?:\\.html)?", "status": 308, "headers": { "Location": "/" } },
+    { "src": "/([a-zA-Z0-9_-]+)\\.html", "status": 308, "headers": { "Location": "/$1" } },
+    { "src": "/([a-zA-Z0-9_-]+)/", "status": 308, "headers": { "Location": "/$1" } },
+    { "src": "/([a-zA-Z0-9_-]+)", "dest": "/public/$1.html" },
     { "src": "/(.*)", "dest": "/public/$1" }
   ]
 }

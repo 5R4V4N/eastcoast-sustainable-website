@@ -25,8 +25,11 @@ const partials = Object.fromEntries(
 const dropdown = partials.header.match(/<ul class="services-dropdown[\s\S]*?<\/ul>/)[0];
 const series = [...dropdown.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(([, href, title]) => ({ href, title }));
 
+// Links are clean URLs: process.html is linked as /process, index.html as /.
+const hrefOf = page => page === 'index.html' ? '/' : '/' + page.replace(/\.html$/, '');
+
 function pager(page) {
-    const at = series.findIndex(p => p.href === page);
+    const at = series.findIndex(p => p.href === hrefOf(page));
     if (at < 0) throw new Error(`${page}: has a pager but is not in the header dropdown`);
     const step = (p, rel, label, icon) => p
         ? `<a class="pager-step is-${rel}" rel="${rel}" href="${p.href}"><i class="fa-solid ${icon}" aria-hidden="true"></i>`
@@ -49,12 +52,13 @@ function render(name, page) {
     let html = partials[name];
     if (name === 'header') {
         // Highlight the nav entry for the current page.
-        html = html.split(`href="${page}"`).join(`href="${page}" aria-current="page"`);
+        const href = hrefOf(page);
+        html = html.split(`href="${href}"`).join(`href="${href}" aria-current="page"`);
     }
     if (page === 'index.html') {
         // On the home page, section links scroll in place instead of reloading.
-        html = html.split('href="index.html#').join('href="#');
-        html = html.split('href="index.html"').join('href="#"');
+        html = html.split('href="/#').join('href="#');
+        html = html.split('href="/"').join('href="#"');
     }
     return html;
 }
