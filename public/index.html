@@ -40,9 +40,9 @@
         }
     </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="greenery.css">
+    <link rel="stylesheet" href="motion.css">
     <!-- END:head -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 
 <body class="font-body text-[#5f6368] antialiased overflow-x-hidden"
@@ -69,7 +69,7 @@
             <div class="container mx-auto px-6 max-w-7xl py-3 flex justify-between items-center"
                 style="border-bottom:1px solid #e8eaed;">
                 <a href="#" aria-current="page" class="flex items-center">
-                    <img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                    <img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                         style="height:64px;width:auto;object-fit:contain;">
                 </a>
                 <ul class="hidden lg:flex items-center space-x-6" style="font-size:14px;font-weight:500;">
@@ -91,15 +91,12 @@
                     <li><a href="resources.html">Resources</a></li>
                 </ul>
                 <div class="hidden lg:flex items-center gap-3">
-                    <a href="#contact"
-                        style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
-                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                    <a class="btn-leaf" href="#contact"
+                        style="color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;">Contact
                         Us</a>
                     <button id="nav-login-btn" onclick="triggerGoogleLogin()"
-                        class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
-                        style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
-                        onmouseover="this.style.borderColor='#0066B3';this.style.color='#0066B3'"
-                        onmouseout="this.style.borderColor='#e8eaed';this.style.color='#1d235c'">
+                        class="btn-ghost flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all"
+                        style="cursor:pointer;">
                         <i class="fa-brands fa-google text-[14px]"></i> Sign In
                     </button>
                     <div id="nav-user-menu" class="relative" style="display:none;">
@@ -148,13 +145,13 @@
                 <li><a href="resources.html" class="mobile-link block">Resources</a></li>
             </ul>
             <div class="mt-10 flex flex-col items-center gap-4">
-                <a href="#contact" class="mobile-link"
-                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                <a href="#contact" class="btn-leaf mobile-link"
+                    style="color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
                     Us</a>
                 <button id="mobile-login-btn"
                     onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
-                    class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
-                    style="background:#fff;border:2px solid #e8eaed;color:#1d235c;cursor:pointer;">
+                    class="btn-ghost flex items-center gap-3 px-8 py-3 rounded-full text-base font-semibold transition-all"
+                    style="cursor:pointer;">
                     <i class="fa-brands fa-google"></i> Sign In with Google
                 </button>
                 <div id="mobile-user-info" style="display:none;" class="flex flex-col items-center gap-3">
@@ -174,9 +171,8 @@
         <section class="min-h-screen flex flex-col justify-center relative pt-24 pb-16 px-6"
             style="background:transparent;z-index:0;">
             <div class="container mx-auto max-w-5xl text-center space-y-8 fade-in">
-                <div
-                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-jade/40 bg-jade/5 text-[11px] font-medium tracking-wide text-[#1d235c] mx-auto shadow-[0_0_15px_rgba(0,184,148,0.15)] uppercase">
-                    <i class="fa-solid fa-building-columns text-jade"></i>
+                <div class="hero-badge">
+                    <span class="hero-badge-seal" aria-hidden="true"><i class="fa-solid fa-building-columns"></i></span>
                     ACCREDITED ENERGY CONSULTANCY FIRM
                 </div>
                 <h1 class="font-heading text-4xl md:text-7xl font-bold leading-tight text-[#1d235c]">
@@ -191,9 +187,7 @@
                 </p>
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
                     <a href="#services"
-                        class="px-8 py-3.5 rounded-full text-[15px] font-bold tracking-wide w-full sm:w-auto text-white"
-                        style="background:#0066B3;" onmouseover="this.style.background='#004f8c'"
-                        onmouseout="this.style.background='#0066B3'">
+                        class="btn-leaf px-8 py-3.5 rounded-full text-[15px] font-bold tracking-wide w-full sm:w-auto text-white">
                         Explore Our Services
                     </a>
                     <a href="#why-us"
@@ -693,6 +687,8 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
                 <section id="locations" class="py-24 px-6 bg-white relative z-10">
                     <div class="container mx-auto max-w-7xl">
                         <div class="text-center mb-16 fade-in">
@@ -702,12 +698,24 @@
                         </div>
                         <div
                             class="relative w-full max-w-5xl mx-auto fade-in bg-white border border-gray-100 p-4 rounded-[2.5rem] shadow-2xl">
-                            <div id="leaflet-map"
-                                style="width:100%;height:518px;border-radius:2rem;overflow:hidden;z-index:0;"></div>
+                            <!-- footprint-map:start -->
+                            <div id="footprint-map" class="fp-map" style="aspect-ratio:1000/513;">
+                                <img class="fp-dots" src="media/footprint-map.svg" alt="" width="1000" height="513" loading="lazy" decoding="async">
+                                <svg class="fp-arcs" viewBox="0 0 1000 513" aria-hidden="true">
+                                    <path class="fp-arc" style="--i:1" d="M392.9 258.1Q381.8 270.9 370.7 349.7"/>
+                                    <path class="fp-arc" style="--i:2" d="M392.9 258.1Q397.0 167.9 401.1 152.1"/>
+                                    <path class="fp-arc" style="--i:3" d="M392.9 258.1Q568.1 157.0 743.4 303.4"/>
+                                </svg>
+                                <div class="fp-pin is-hq" tabindex="0" style="left:39.29%;top:50.31%;--i:0;"><i class="fp-ring"></i><span class="fp-drop"></span><span class="fp-label">Visakhapatnam <em>(HQ)</em></span></div>
+                                <div class="fp-pin" tabindex="0" style="left:37.07%;top:68.16%;--i:1;"><span class="fp-drop"></span><span class="fp-label">Sri Lanka</span></div>
+                                <div class="fp-pin" tabindex="0" style="left:40.11%;top:29.64%;--i:2;"><span class="fp-drop"></span><span class="fp-label">Nepal</span></div>
+                                <div class="fp-pin fp-left" tabindex="0" style="left:74.34%;top:59.14%;--i:3;"><span class="fp-drop"></span><span class="fp-label">Philippines</span></div>
+                            </div>
+                            <!-- footprint-map:end -->
                             <div class="flex flex-wrap justify-center gap-6 mt-6 pb-2 text-xs font-bold uppercase tracking-widest"
                                 style="color:#5f6368;">
                                 <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full"
-                                        style="background:#39B54A;"></span> HQ: Vizag (AP)</span>
+                                        style="background:#39B54A;"></span> HQ: Visakhapatnam (AP)</span>
                                 <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full"
                                         style="background:#FDB813;"></span> Sri Lanka</span>
                                 <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full"
@@ -717,35 +725,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <script>
-                        document.addEventListener('DOMContentLoaded', () => {
-                            const map = L.map('leaflet-map', {
-                                center: [15, 95],
-                                zoom: 4,
-                                scrollWheelZoom: false
-                            });
-
-                            L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-                                attribution: '&copy; OpenStreetMap &copy; CARTO'
-                            }).addTo(map);
-
-                            const createIcon = (color) => L.divIcon({
-                                className: 'custom-map-icon',
-                                html: `<div style="background:${color};width:16px;height:16px;border:3px solid #fff;border-radius:50%;box-shadow:0 0 10px rgba(0,0,0,0.2);"></div>`,
-                                iconSize: [16, 16],
-                                iconAnchor: [8, 8]
-                            });
-
-                            const hqIcon = createIcon('#39B54A');
-                            const clientIcon = createIcon('#FDB813');
-
-                            L.marker([17.6868, 83.2185], { icon: hqIcon }).addTo(map).bindPopup('<b>Vizag (AP)</b><br>Global Headquarters');
-                            L.marker([7.8731, 80.7718], { icon: clientIcon }).addTo(map).bindPopup('<b>Sri Lanka</b><br>Client Projects');
-                            L.marker([28.3949, 84.1240], { icon: clientIcon }).addTo(map).bindPopup('<b>Nepal</b><br>Client Projects');
-                            L.marker([12.8797, 121.7740], { icon: clientIcon }).addTo(map).bindPopup('<b>Philippines</b><br>Client Projects');
-                        });
-                    </script>
                 </section>
 
                 <section class="py-24 bg-mid px-6">
@@ -834,15 +813,15 @@
                     <div class="container mx-auto max-w-7xl">
                         <div class="text-center max-w-3xl mx-auto mb-12 fade-in">
                             <span class="text-[12px] font-bold tracking-[0.2em] uppercase flex items-center justify-center gap-3 mb-4" style="color:#1B3A7A;">
-                                <span class="w-8 h-px" style="background:#1B3A7A;"></span> CREDENTIALS <span class="w-8 h-px" style="background:#1B3A7A;"></span>
+                                <span class="w-8 h-px" style="background:#1B3A7A;"></span> ACCREDITATIONS <span class="w-8 h-px" style="background:#1B3A7A;"></span>
                             </span>
                             <h2 class="font-heading text-4xl md:text-5xl font-bold mb-6">Our Standards and Our Status</h2>
                             <div id="accreditation-disclaimer" class="text-muted text-base mb-8 leading-relaxed space-y-4">
                                 <p>East Coast Sustainable Private Limited operates a management system for the validation and verification of environmental information and greenhouse gas statements, conforming to ISO/IEC 17029:2019 and ISO 14065:2020, and applying ISO 14064-3:2019 to the validation and verification activity and ISO 14066:2023 to the competence of its teams.</p>
-                                <p>East Coast Sustainable Private Limited is not accredited by any accreditation body for validation or verification activities, and no statement on this website should be read as a claim of accreditation. The company’s existing credentials, with their issuing authorities, references and validity, are set out on the <a href="accreditations.html" class="underline hover:text-[#0066B3]">Credentials page</a>.</p>
+                                <p>East Coast Sustainable Private Limited is not accredited by any accreditation body for validation or verification activities, and no statement on this website should be read as a claim of accreditation. The company’s existing accreditations, with their issuing authorities, references and validity, are set out on the <a href="accreditations.html" class="underline hover:text-[#0066B3]">Accreditations page</a>.</p>
                             </div>
-                            <a href="accreditations.html" class="inline-flex items-center gap-3 px-8 py-4 rounded-full text-[15px] font-bold text-white transition-all" style="background:#0066B3;" onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">
-                                View Credentials <i class="fa-solid fa-arrow-right"></i>
+                            <a href="accreditations.html" class="btn-leaf inline-flex items-center gap-3 px-8 py-4 rounded-full text-[15px] font-bold text-white transition-all">
+                                View Accreditations <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
                     </div>
@@ -873,8 +852,7 @@
                         </div>
                         <div class="text-center fade-in">
                             <a href="resources.html"
-                                class="inline-flex items-center gap-3 px-8 py-4 rounded-full text-[15px] font-bold text-white transition-all"
-                                style="background:#0066B3;" onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">
+                                class="btn-leaf inline-flex items-center gap-3 px-8 py-4 rounded-full text-[15px] font-bold text-white transition-all">
                                 Visit Resources Page <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
@@ -900,11 +878,13 @@
                                     <p class="text-sm text-muted mb-6">Our experts are prepared to help your
                                         organization
                                         achieve compliance and absolute efficiency.</p>
-                                    <a href="mailto:business@eastcoast.net.in"
-                                        style="background:#0066B3;color:#fff;padding:14px 32px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;display:inline-block;transition:background .2s;"
-                                        onmouseover="this.style.background='#004f8c'"
-                                        onmouseout="this.style.background='#0066B3'">Email
+                                    <div class="flex items-center justify-center gap-3">
+                                        <a class="btn-leaf" href="mailto:business@eastcoast.net.in"
+                                        style="color:#fff;padding:14px 32px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;display:inline-block;">Email
                                         Us Directly</a>
+                                        <a href="https://www.linkedin.com/in/east-coast-sustainable-private-ltd-632a38178/"
+                                            class="btn-round" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
                                 </div>
                             </div>
                             <div class="w-full lg:w-2/5 fade-in flex flex-col justify-center space-y-4">
@@ -956,11 +936,6 @@
                                         <p class="text-[15px] text-[#1d235c] font-medium leading-tight">U74999AP2018PTC108807</p>
                                     </div>
                                 </div>
-                                <div class="pt-2 flex gap-4">
-                                    <a href="https://www.linkedin.com/in/east-coast-sustainable-private-ltd-632a38178/"
-                                        class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-[#1d235c] hover:text-jade hover:border-jade transition-colors"><i
-                                            class="fa-brands fa-linkedin-in"></i></a>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -971,7 +946,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                     <div>
                         <div class="mb-6">
-                            <a href="#"><img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                            <a href="#"><img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                                     style="height:56px;width:auto;object-fit:contain;"></a>
                         </div>
                         <p class="text-muted text-sm leading-relaxed">Driving Efficiency, Enabling
@@ -986,7 +961,7 @@
                                     Services</a></li>
                             <li><a href="#why-us" class="hover:text-gold transition-colors">Why Us</a></li>
                             <li><a href="#clients" class="hover:text-gold transition-colors">Clients</a></li>
-                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Credentials</a>
+                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Accreditations</a>
                             </li>
                             <li><a href="policies.html" class="hover:text-gold transition-colors">Policies</a></li>
                             <li><a href="resources.html" class="hover:text-gold transition-colors">Resources</a></li>
@@ -1090,6 +1065,10 @@
     <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="main.js"></script>
     <script src="auth.js"></script>
+    <script src="greenery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"
+        integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous"></script>
+    <script src="motion.js"></script>
             <!-- END:scripts -->
             <style>
                 @keyframes blink {
@@ -1179,7 +1158,6 @@
 
                 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
             </script>
-
 
 
 </body>
