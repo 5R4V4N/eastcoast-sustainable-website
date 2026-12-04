@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Credentials — East Coast Sustainable Private Limited</title>
+    <title>Accreditations — East Coast Sustainable Private Limited</title>
     <meta name="description" content="Credentials held by East Coast Sustainable Private Limited, with the authority that issued each one.">
     <!-- BEGIN:head -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,6 +41,8 @@
         }
     </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="greenery.css">
+    <link rel="stylesheet" href="motion.css">
     <!-- END:head -->
     <style>
         .accred-card {
@@ -82,7 +84,7 @@
             <div class="container mx-auto px-6 max-w-7xl py-3 flex justify-between items-center"
                 style="border-bottom:1px solid #e8eaed;">
                 <a href="index.html" class="flex items-center">
-                    <img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                    <img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                         style="height:64px;width:auto;object-fit:contain;">
                 </a>
                 <ul class="hidden lg:flex items-center space-x-6" style="font-size:14px;font-weight:500;">
@@ -104,15 +106,12 @@
                     <li><a href="resources.html">Resources</a></li>
                 </ul>
                 <div class="hidden lg:flex items-center gap-3">
-                    <a href="index.html#contact"
-                        style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
-                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                    <a class="btn-leaf" href="index.html#contact"
+                        style="color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;">Contact
                         Us</a>
                     <button id="nav-login-btn" onclick="triggerGoogleLogin()"
-                        class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
-                        style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
-                        onmouseover="this.style.borderColor='#0066B3';this.style.color='#0066B3'"
-                        onmouseout="this.style.borderColor='#e8eaed';this.style.color='#1d235c'">
+                        class="btn-ghost flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all"
+                        style="cursor:pointer;">
                         <i class="fa-brands fa-google text-[14px]"></i> Sign In
                     </button>
                     <div id="nav-user-menu" class="relative" style="display:none;">
@@ -161,13 +160,13 @@
                 <li><a href="resources.html" class="mobile-link block">Resources</a></li>
             </ul>
             <div class="mt-10 flex flex-col items-center gap-4">
-                <a href="index.html#contact" class="mobile-link"
-                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                <a href="index.html#contact" class="btn-leaf mobile-link"
+                    style="color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
                     Us</a>
                 <button id="mobile-login-btn"
                     onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
-                    class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
-                    style="background:#fff;border:2px solid #e8eaed;color:#1d235c;cursor:pointer;">
+                    class="btn-ghost flex items-center gap-3 px-8 py-3 rounded-full text-base font-semibold transition-all"
+                    style="cursor:pointer;">
                     <i class="fa-brands fa-google"></i> Sign In with Google
                 </button>
                 <div id="mobile-user-info" style="display:none;" class="flex flex-col items-center gap-3">
@@ -187,12 +186,12 @@
 
         <section class="page-hero pt-40 pb-20 px-6 text-white text-center" style="margin-top:37px;">
             <div class="container mx-auto max-w-4xl fade-in">
-                <span class="text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block opacity-70">CREDENTIALS</span>
-                <h1 class="font-heading text-5xl md:text-6xl font-bold mb-5">Credentials</h1>
+                <span class="text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block opacity-70">ACCREDITATIONS</span>
+                <h1 class="font-heading text-5xl md:text-6xl font-bold mb-5">Accreditations</h1>
                 <div id="accreditation-disclaimer" class="text-sm opacity-75 max-w-3xl mx-auto mt-6 pt-6 border-t border-white/20 leading-relaxed space-y-3">
                     <p class="font-bold opacity-100">Our standards and our status</p>
                     <p>East Coast Sustainable Private Limited operates a management system for the validation and verification of environmental information and greenhouse gas statements, conforming to ISO/IEC 17029:2019 and ISO 14065:2020, and applying ISO 14064-3:2019 to the validation and verification activity and ISO 14066:2023 to the competence of its teams.</p>
-                    <p>East Coast Sustainable Private Limited is not accredited by any accreditation body for validation or verification activities, and no statement on this website should be read as a claim of accreditation. The company’s existing credentials, with their issuing authorities, references and validity, are set out on the Credentials page.</p>
+                    <p>East Coast Sustainable Private Limited is not accredited by any accreditation body for validation or verification activities, and no statement on this website should be read as a claim of accreditation. The company’s existing accreditations, with their issuing authorities, references and validity, are set out on the Accreditations page.</p>
                 </div>
             </div>
         </section>
@@ -312,9 +311,8 @@
 
                 <div id="accred-auth-controls" class="text-center mt-12" style="display:none;">
                     <button onclick="openAccredModal()"
-                        class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-[14px] font-semibold transition-all"
-                        style="background:#0066B3;color:#fff;" onmouseover="this.style.background='#004f8c'"
-                        onmouseout="this.style.background='#0066B3'">
+                        class="btn-leaf inline-flex items-center gap-2 px-6 py-3 rounded-full text-[14px] font-semibold transition-all"
+                        style="color:#fff;">
                         <i class="fa-solid fa-plus"></i> Add Accreditation
                     </button>
                 </div>
@@ -368,9 +366,7 @@
                                 </div>
                             </div>
                             <button onclick="addNewAccred()"
-                                class="w-full py-3 rounded-lg text-[14px] font-bold text-white transition-all mt-4"
-                                style="background:#0066B3;" onmouseover="this.style.background='#004f8c'"
-                                onmouseout="this.style.background='#0066B3'">
+                                class="btn-leaf w-full py-3 rounded-lg text-[14px] font-bold text-white transition-all mt-4">
                                 Add to Page
                             </button>
                         </div>
@@ -385,7 +381,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                     <div>
                         <div class="mb-6">
-                            <a href="index.html"><img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                            <a href="index.html"><img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                                     style="height:56px;width:auto;object-fit:contain;"></a>
                         </div>
                         <p class="text-muted text-sm leading-relaxed">Driving Efficiency, Enabling
@@ -400,7 +396,7 @@
                                     Services</a></li>
                             <li><a href="index.html#why-us" class="hover:text-gold transition-colors">Why Us</a></li>
                             <li><a href="index.html#clients" class="hover:text-gold transition-colors">Clients</a></li>
-                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Credentials</a>
+                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Accreditations</a>
                             </li>
                             <li><a href="policies.html" class="hover:text-gold transition-colors">Policies</a></li>
                             <li><a href="resources.html" class="hover:text-gold transition-colors">Resources</a></li>
@@ -505,6 +501,10 @@
     <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="main.js"></script>
     <script src="auth.js"></script>
+    <script src="greenery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"
+        integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous"></script>
+    <script src="motion.js"></script>
     <!-- END:scripts -->
 
 

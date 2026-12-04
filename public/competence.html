@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Competence — East Coast Sustainable Private Limited</title>
-    <meta name="description"
-        content="How East Coast Sustainable Private Limited ensures the competence of its validation and verification teams.">
+    <meta name="description" content="The validation and verification team at East Coast Sustainable Private Limited.">
     <!-- BEGIN:head -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +41,8 @@
         }
     </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="greenery.css">
+    <link rel="stylesheet" href="motion.css">
     <!-- END:head -->
 </head>
 
@@ -69,7 +70,7 @@
             <div class="container mx-auto px-6 max-w-7xl py-3 flex justify-between items-center"
                 style="border-bottom:1px solid #e8eaed;">
                 <a href="index.html" class="flex items-center">
-                    <img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                    <img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                         style="height:64px;width:auto;object-fit:contain;">
                 </a>
                 <ul class="hidden lg:flex items-center space-x-6" style="font-size:14px;font-weight:500;">
@@ -91,15 +92,12 @@
                     <li><a href="resources.html">Resources</a></li>
                 </ul>
                 <div class="hidden lg:flex items-center gap-3">
-                    <a href="index.html#contact"
-                        style="background:#0066B3;color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s;"
-                        onmouseover="this.style.background='#004f8c'" onmouseout="this.style.background='#0066B3'">Contact
+                    <a class="btn-leaf" href="index.html#contact"
+                        style="color:#fff;padding:9px 22px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;">Contact
                         Us</a>
                     <button id="nav-login-btn" onclick="triggerGoogleLogin()"
-                        class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all"
-                        style="background:#fff;border:1.5px solid #e8eaed;color:#1d235c;cursor:pointer;"
-                        onmouseover="this.style.borderColor='#0066B3';this.style.color='#0066B3'"
-                        onmouseout="this.style.borderColor='#e8eaed';this.style.color='#1d235c'">
+                        class="btn-ghost flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all"
+                        style="cursor:pointer;">
                         <i class="fa-brands fa-google text-[14px]"></i> Sign In
                     </button>
                     <div id="nav-user-menu" class="relative" style="display:none;">
@@ -148,13 +146,13 @@
                 <li><a href="resources.html" class="mobile-link block">Resources</a></li>
             </ul>
             <div class="mt-10 flex flex-col items-center gap-4">
-                <a href="index.html#contact" class="mobile-link"
-                    style="background:#0066B3;color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
+                <a href="index.html#contact" class="btn-leaf mobile-link"
+                    style="color:#fff;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;">Contact
                     Us</a>
                 <button id="mobile-login-btn"
                     onclick="triggerGoogleLogin(); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('mobile-menu').style.pointerEvents='none';"
-                    class="flex items-center gap-3 px-8 py-3 rounded-lg text-base font-semibold transition-all"
-                    style="background:#fff;border:2px solid #e8eaed;color:#1d235c;cursor:pointer;">
+                    class="btn-ghost flex items-center gap-3 px-8 py-3 rounded-full text-base font-semibold transition-all"
+                    style="cursor:pointer;">
                     <i class="fa-brands fa-google"></i> Sign In with Google
                 </button>
                 <div id="mobile-user-info" style="display:none;" class="flex flex-col items-center gap-3">
@@ -172,86 +170,557 @@
         </div>
         <!-- END:header -->
 
-        <!-- Content: ECSPL-WEB-CP-01 Issue 02, §9 -->
+        <!-- Team: details supplied by the team, 30.11.2026 -->
         <section class="page-hero pt-40 pb-16 px-6 text-white text-center" style="margin-top:37px;">
             <div class="container mx-auto max-w-4xl">
-                <span class="text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block opacity-70">VALIDATION
-                    &amp; VERIFICATION</span>
                 <h1 class="font-heading text-4xl md:text-5xl font-bold">Competence</h1>
             </div>
         </section>
 
         <main class="py-16 md:py-20 bg-mid px-4 sm:px-6">
-            <div class="container mx-auto max-w-4xl">
-                <article class="doc bg-white rounded-2xl border border-[#e8eaed] p-6 md:p-12">
-                    <h2>How we ensure competence</h2>
-                    <p>Validation and verification depend on the competence of the people who perform them. East Coast
-                        Sustainable Private Limited maintains a competence management system for all personnel involved
-                        in application review, engagement acceptance, planning, validation and verification activities,
-                        technical review, decision-making and programme management. Competence requirements for teams
-                        validating and verifying environmental information are based on ISO 14066:2023 and on the
-                        requirements of the applicable programme.</p>
+            <div class="container mx-auto max-w-7xl">
+                <section class="team-group">
+                    <h2>Directors</h2>
+                    <ul class="team-list">
+                        <li class="team-card" id="gandepalli-srinivasa-rao">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Gandepalli Srinivasa Rao">
+                                <img src="team/gandepalli-srinivasa-rao.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Gandepalli Srinivasa Rao</button>
+                                    <a class="team-linkedin" href="https://www.linkedin.com/in/srinivasaraogandepalli/" target="_blank" rel="noopener" aria-label="Gandepalli Srinivasa Rao on LinkedIn (opens in a new tab)"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                                </h3>
+                                <p class="team-role">Director</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Director</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Roles</dt>
+                                        <dd>Team Leader / Lead Verifier / Independent Reviewer</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>30 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                        <dd>PG Diploma in Energy Management</dd>
+                                        <dd>Master of Science in Environmental Management and Policy</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Accredited Energy Auditor – AEA0251</dd>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - GHG/108/25/854/BEE/07</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-26</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Professional Recognitions</dt>
+                                        <dd>Chartered Engineer (India)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Professional Memberships</dt>
+                                        <dd>ISHRAE (46233)</dd>
+                                        <dd>IGBC (IGBC - IM – 10500155)</dd>
+                                        <dd>AOTS (Japan)</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="pulavarty-veera-ramprasad">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Pulavarty Veera Ramprasad">
+                                <img src="@ Logos/RamprasadPulavarty.jpeg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Pulavarty Veera Ramprasad</button>
+                                    <a class="team-linkedin" href="https://www.linkedin.com/in/ramprasadpulavarty/" target="_blank" rel="noopener" aria-label="Pulavarty Veera Ramprasad on LinkedIn (opens in a new tab)"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                                </h3>
+                                <p class="team-role">Director</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Director</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Roles</dt>
+                                        <dd>Team Member / Verifier</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>33 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                        <dd>PG Diploma in Energy Management</dd>
+                                        <dd>Masters in Business Administration</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Accredited Energy Auditor – AEA0330</dd>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - GHG/108/25/854/BEE/08</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-27</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Professional Recognitions</dt>
+                                        <dd>Chartered Engineer (UK)</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                    </ul>
+                </section>
 
-                    <div class="table-wrap">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th scope="col">Role</th>
-                                    <th scope="col">What the role does</th>
-                                    <th scope="col">Competence basis</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Team leader</td>
-                                    <td>Leads the engagement, plans the work, directs the team, forms the conclusion
-                                        for review</td>
-                                    <td>Sector and greenhouse gas competence, engagement leadership, applicable
-                                        standard and programme</td>
-                                </tr>
-                                <tr>
-                                    <td>Team member</td>
-                                    <td>Performs evaluation of information, data and evidence</td>
-                                    <td>Technical and sector competence relevant to the assignment</td>
-                                </tr>
-                                <tr>
-                                    <td>Technical expert</td>
-                                    <td>Provides specialist knowledge where the team requires it</td>
-                                    <td>Demonstrated expertise in the specific technical area</td>
-                                </tr>
-                                <tr>
-                                    <td>Independent technical reviewer</td>
-                                    <td>Reviews the work and the proposed conclusion before the decision, having taken
-                                        no part in the engagement</td>
-                                    <td>Competence equal to or greater than the team leader for that engagement</td>
-                                </tr>
-                                <tr>
-                                    <td>Decision maker</td>
-                                    <td>Takes the validation or verification decision and authorises issue of the
-                                        statement</td>
-                                    <td>Authorised for the scheme and sector; independent of the engagement</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
+                <section class="team-group">
+                    <h2>Team Members</h2>
+                    <ul class="team-list">
+                        <li class="team-card" id="pinjaralu-mahesh-kumar">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Pinjaralu Mahesh Kumar">
+                                <img src="team/pinjaralu-mahesh-kumar.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Pinjaralu Mahesh Kumar</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Verifier</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Verifier</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>25 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Certified Energy Auditor – EA-35030</dd>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - GHG/108/25/854/BEE/13</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-28</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="ravinder-vithoba-vanam">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Ravinder Vithoba Vanam">
+                                <img src="team/ravinder-vithoba-vanam.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Ravinder Vithoba Vanam</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Verifier</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Verifier</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>43 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                        <dd>Master in Management Studies Materials Management &amp; Finance Management</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Certified Energy Auditor – EA-13585</dd>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - GHG/108/25/854/BEE/09</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-29</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="shaik-basheer-ahmmad">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Shaik Basheer Ahmmad">
+                                <img src="team/shaik-basheer-ahmmad.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Shaik Basheer Ahmmad</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Verifier / Technical Manager</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Verifier / Technical Manager</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>3 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>Diploma in Electrical &amp; Electronics Engineering</dd>
+                                        <dd>B. Tech – Electrical &amp; Electronics Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - GHG/108/25/854/BEE/11</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-30</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="alla-yeswanth-naveen-kumar">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Alla Yeswanth Naveen Kumar">
+                                <img src="team/alla-yeswanth-naveen-kumar.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Alla Yeswanth Naveen Kumar</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Administration and Finance Manager</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Administration and Finance Manager</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>3 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-31</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="abdul-rahman-khan">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Abdul Rahman Khan">
+                                <img src="team/abdul-rahman-khan.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Abdul Rahman Khan</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Verifier</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Verifier</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>2 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>Diploma in Electrical &amp; Electronics Engineering</dd>
+                                        <dd>B. Tech – Electrical &amp; Electronics Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>GHG Lead Verifier (ISO 14064-1/2/3) - TVE12AC446</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-32</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="mohammed-tajuddin">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Mohammed Tajuddin">
+                                <img src="team/mohammed-tajuddin.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Mohammed Tajuddin</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member / Quality Manager</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member / Quality Manager</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>1 Year</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>Diploma in Electrical &amp; Electronics Engineering</dd>
+                                        <dd>B. Tech – Electrical &amp; Electronics Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-33</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="madugula-kiran-babu">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Madugula Kiran Babu">
+                                <img src="team/madugula-kiran-babu.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Madugula Kiran Babu</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Team Member</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Team Member</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>1 Year</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-34</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                    </ul>
+                </section>
 
-                    <p>Competence is established through education, professional qualification, sector and technical
-                        experience, greenhouse gas experience, training, examination where applicable, witnessed
-                        activity and documented evaluation, and is monitored on a continuing basis. Personnel are
-                        authorised for defined scopes only, and authorisation is withdrawn where continuing competence
-                        is not demonstrated.</p>
-
-                    <!-- To come: interactive team structure (team leaders, members, sector experts), pending
-                         confirmation with Taj; and individual qualifications (CEA, AEA, GHG lead verifier) as
-                         named individuals with issuer and certificate number, per §9. -->
-
-                    <nav class="doc-links" aria-label="Related pages">
-                        <a href="process.html">Our validation and verification process</a>
-                        <a href="accreditations.html">Credentials</a>
-                    </nav>
-                </article>
+                <section class="team-group">
+                    <h2>Sector Experts</h2>
+                    <ul class="team-list">
+                        <li class="team-card" id="suman-sarkar">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Suman Sarkar">
+                                <img src="team/suman-sarkar.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Suman Sarkar</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Sector Expert (Aluminium)</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Sector Expert (Aluminium)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>38 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Mechanical Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-35</dd>
+                                        <dd>ISO 45001:2018 – Occupational Health &amp; Safety Management</dd>
+                                        <dd>ISO 55001:2014 – Asset Management</dd>
+                                        <dd>RCM and Reliability Engineering Training</dd>
+                                        <dd>SAP ECC Implementation &amp; Maintenance</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="alexander-manomoney">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Alexander Manomoney">
+                                <img src="team/alexander-manomoney.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Alexander Manomoney</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Sector Expert (Cement)</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Sector Expert (Cement)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>50 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Chemical Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Certified Energy Auditor – EA-1372</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-36</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="narayanan-sundararaghavan">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Narayanan Sundararaghavan">
+                                <img src="team/narayanan-sundararaghavan.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Narayanan Sundararaghavan</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Sector Expert (Cement)</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Sector Expert (Cement)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>34 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Electrical &amp; Electronics Engineering</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-37</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="kishore-ranjan-majumder">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Kishore Ranjan Majumder">
+                                <img src="team/kishore-ranjan-majumder.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Kishore Ranjan Majumder</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Sector Expert (Iron &amp; Steel)</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Sector Expert (Iron &amp; Steel)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>46 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>B. Tech – Chemical Engineering</dd>
+                                        <dd>P.G. Diploma Statistical Quality Control &amp; Operations Research</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Certified Energy Auditor – EA-4255</dd>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-38</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                        <li class="team-card" id="kodela-manohar">
+                            <button type="button" class="team-photo" data-team-open aria-haspopup="dialog" aria-label="More about Kodela Manohar">
+                                <img src="team/kodela-manohar.jpg" alt="">
+                            </button>
+                            <div class="team-text">
+                                <h3 class="team-name">
+                                    <button type="button" data-team-open aria-haspopup="dialog">Kodela Manohar</button>
+                                    <!-- LinkedIn: swap this span for <a class="team-linkedin" href="URL" target="_blank" rel="noopener" aria-label="NAME on LinkedIn (opens in a new tab)"> --><span class="team-linkedin is-empty" aria-hidden="true"><i class="fa-brands fa-linkedin"></i></span>
+                                </h3>
+                                <p class="team-role">Sector Expert (Textile)</p>
+                            </div>
+                            <template class="team-details">
+                                <!-- Details shown when the photo or name is clicked -->
+                                <dl class="team-facts">
+                                    <div>
+                                        <dt>Designation</dt>
+                                        <dd>Sector Expert (Textile)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Years of Experience</dt>
+                                        <dd>46 Years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Qualification</dt>
+                                        <dd>Bachelors in Business Administration</dd>
+                                        <dd>Masters in Business Administration</dd>
+                                        <dd>Diploma in Textile Technology</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Certifications</dt>
+                                        <dd>Lead Implementor (ISO 17029:2019, ISO 14065:2020, ISO 14066:2023) - LIC-VVB-2026-39</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </li>
+                    </ul>
+                </section>
             </div>
         </main>
+
+        <dialog id="team-dialog" class="team-dialog" aria-labelledby="team-dialog-name">
+            <button type="button" class="team-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            <div class="team-dialog-head">
+                <div class="team-photo" data-slot="photo"></div>
+                <div>
+                    <h2 class="team-name" data-slot="name"></h2>
+                    <p class="team-role" data-slot="role"></p>
+                </div>
+            </div>
+            <div class="team-dialog-body" data-slot="details"></div>
+        </dialog>
 
         <!-- BEGIN:footer -->
         <footer class="bg-white border-t border-[rgba(0,0,0,0.05)] pt-20 pb-8 px-6 relative z-10">
@@ -259,7 +728,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                     <div>
                         <div class="mb-6">
-                            <a href="index.html"><img src="logotext.png" alt="East Coast Sustainable Private Limited"
+                            <a href="index.html"><img src="media/logo-clear.png" alt="East Coast Sustainable Private Limited"
                                     style="height:56px;width:auto;object-fit:contain;"></a>
                         </div>
                         <p class="text-muted text-sm leading-relaxed">Driving Efficiency, Enabling
@@ -274,7 +743,7 @@
                                     Services</a></li>
                             <li><a href="index.html#why-us" class="hover:text-gold transition-colors">Why Us</a></li>
                             <li><a href="index.html#clients" class="hover:text-gold transition-colors">Clients</a></li>
-                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Credentials</a>
+                            <li><a href="accreditations.html" class="hover:text-gold transition-colors">Accreditations</a>
                             </li>
                             <li><a href="policies.html" class="hover:text-gold transition-colors">Policies</a></li>
                             <li><a href="resources.html" class="hover:text-gold transition-colors">Resources</a></li>
@@ -378,7 +847,12 @@
     <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="main.js"></script>
     <script src="auth.js"></script>
+    <script src="greenery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"
+        integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous"></script>
+    <script src="motion.js"></script>
     <!-- END:scripts -->
+    <script src="team.js"></script>
 </body>
 
 </html>
